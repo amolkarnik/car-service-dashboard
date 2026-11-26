@@ -27,6 +27,8 @@ If both devices are signed in to the same Apple Account with iCloud Drive turned
 - your receipt PDFs and scanned receipts in the `Receipts` folder will sync too;
 - if you edit records while you're offline, the app will merge your changes when your devices sync again.
 
+You can see these files in the **Car Service Dashboard** folder in iCloud Drive, in the Files app and in Finder.
+
 ### How do I change a vehicle's color?
 
 1. Open **Home**.

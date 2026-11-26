@@ -32,7 +32,7 @@ When you import an invoice, the app will read its text, pick out the details and
 
 ## 3. Other processing and diagnostics
 
-When you scan a document, the app will use Apple's Vision and VisionKit frameworks to scan it and recognize its text on your device. The app will also index your garage records on your device, using SQLite and on-device embeddings.
+When you scan a document, the app will use Apple's Vision and VisionKit frameworks to scan it and recognize its text on your device.
 
 The app does not include third-party analytics, advertising or tracking SDKs, and it will not send your garage data to a server run by the developer. Crash reports and diagnostics that Apple collects follow your device settings and Apple's policies.
 
@@ -40,7 +40,7 @@ The app does not include third-party analytics, advertising or tracking SDKs, an
 
 If you use the built-in storage location, your vehicle records and attached invoice PDFs are stored in the app's Application Support folder. You can choose a custom folder instead. Then storage and sync depend on the folder you choose.
 
-When iCloud is available and you have turned it on for the app, your vehicle records and attached invoice PDFs in the app's iCloud container will sync across your Apple devices. The developer has no access to your iCloud account or container. The search index stays in the app's local storage and does not sync.
+When iCloud is available and you have turned it on for the app, your vehicle records and attached invoice PDFs in the app's iCloud container will sync across your Apple devices. The developer has no access to your iCloud account or container. Your synced records and invoices are in a **Car Service Dashboard** folder in iCloud Drive. You can see and open that folder in the Files app and in Finder, and so can anyone who uses your iCloud account.
 
 ## 5. Camera
 
