@@ -27,7 +27,7 @@ Car Service Dashboard keeps your car's service history, receipts and spending in
 ## Ask about your garage
 
 - You can ask questions such as "When was my last oil change, and what did it cost?" Apple Private Cloud Compute answers, and you can see the visits each answer used.
-- Ask is off until you turn it on. When you ask a question, the app will send your question and, for the vehicles you have selected, each visit's date, cost, odometer reading, service provider and service descriptions, plus your spending totals. Ask does not send your VINs, license plates, receipts or files. You can read the details in the [privacy policy](privacy.html).
+- Ask is off until you turn it on. When you ask a question, the app will send your question and, for the vehicles you have selected, each visit's date, cost, odometer reading, service provider and service descriptions, plus your spending totals. Ask does not send your VINs, license plates, notes, receipts or files. You can read the details in the [privacy policy](privacy.html).
 - You need iOS 27 or macOS 27 and an internet connection to use Ask.
 
 ## Spending

@@ -22,7 +22,7 @@ When you ask a question, the app will send these to Apple's PCC service:
 - for those vehicles, each saved visit's date, cost, odometer reading, service provider and service descriptions;
 - your spending totals for those vehicles.
 
-Ask does not send the VIN or license plate saved for a vehicle, or your notes, receipts, invoice files or file names. Your vehicle names and your provider and service text are sent as you saved them. If you typed a VIN, a plate number or anything else into a vehicle name, provider or service, it is sent as part of that text.
+Ask does not send the VIN or license plate saved for a vehicle, or your notes, receipts, invoice files or file names. Your vehicle names and your provider and service text are sent as you saved them. Provider and service text can come from the invoices you imported, as the app read them, or from your own edits. If you typed a VIN, a plate number or anything else into a vehicle name, provider or service, it is sent as part of that text.
 
 Each question you ask is sent on its own. Your earlier questions and answers are not sent again. Apple processes PCC requests under Apple's privacy and security practices. The developer does not receive your question or the answer.
 

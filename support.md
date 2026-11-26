@@ -58,7 +58,7 @@ No. In this release, the app will read your invoices and write their summaries o
 
 ### What does Ask send, and how do I turn it off?
 
-Ask is off until you turn it on. When you ask a question, the app will send your question to Apple Private Cloud Compute, with each saved visit's date, cost, odometer reading, service provider and service descriptions for the vehicles you have selected, plus your spending totals. Ask does not send your VINs, license plates, notes, receipts or files. The developer does not receive your question or the answer. You can turn Ask off at any time in **Settings > Ask**.
+Ask is off until you turn it on. When you ask a question, the app will send your question to Apple Private Cloud Compute, with each saved visit's date, cost, odometer reading, service provider and service descriptions for the vehicles you have selected, plus your spending totals. Ask does not send your VINs, license plates, notes, receipts or files. Provider and service text can come from the invoices you imported. The developer does not receive your question or the answer. You can turn Ask off at any time in **Settings > Ask**.
 
 You need iOS 27 or macOS 27 and an internet connection to use Ask. Apple sets a daily limit on questions.
 
